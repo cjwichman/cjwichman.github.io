@@ -1,0 +1,483 @@
+# Published papers, newest first.
+
+# Fields: icon (analysis, bicycle, charity, climate, electricity, publicgoods, recreation, snow, water),
+# title, url (optional, links the title), authors, journal or outlet or status, year,
+# abstract (optional, adds the + toggle), links (optional list of label and url).
+# Text is inserted as HTML, so write & as &amp; and use tags such as <em> where needed.
+# hidden: true keeps an entry in this file and off the page.
+
+- icon: snow
+  title: Winters of discontent
+  url: https://www.sciencedirect.com/science/article/pii/S0047272726000733
+  authors: Wichman, C.J.
+  journal: Journal of Public Economics
+  year: 2026
+  abstract: >-
+    Do short-run weather shocks affect migration? I estimate how snow influences county-level migration
+    in the Great Lakes region since 1970. I isolate responses to snow by comparing its effect on net migration
+    across regions exposed to lake-effect snow (LES)—where cold air moving over a Great Lake leads to
+    heavy snow downwind. Higher-than-average snowfall in LES regions leads to net population loss the
+    following year. This response is strongest for young adults and for late-season snow. Snow has virtually
+    no effect on migration in non-LES regions, suggesting that repeated exposure matters more than anomalous
+    weather events.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0047272726000733
+  - label: replication package
+    url: https://doi.org/10.5281/zenodo.19237866
+
+- icon: water
+  title: The economics of equity and affordability in residential water pricing
+  url: https://www.worldscientific.com/doi/10.1142/S2382624X25300026
+  authors: Wichman, C.J.
+  journal: Water Economics and Policy
+  year: 2025
+  abstract: >-
+    In this review, I explore the economic dimensions of equity and affordability in urban residential
+    water pricing. I summarize the growing literature on water affordability and discuss its relationship
+    to more common studies of distributional issues in water demand. I also explore how utilities use
+    various rate structures, such as increasing block rates, to address affordability concerns, emphasizing
+    empirical evidence on the ineffectiveness of these rate structures in achieving equity goals. Moreover,
+    I discuss the design of customer assistance programs in alleviating burdens on low-income households
+    and summarize the scant evidence of the effectiveness of these programs. Ultimately, I highlight the
+    need for more empirical evaluations of equity-focused programs and a greater focus on the distributional
+    consequences of water management strategies to ensure equitable access to this essential resource.
+  links:
+  - label: journal link
+    url: https://www.worldscientific.com/doi/10.1142/S2382624X25300026
+
+- icon: publicgoods
+  title: Cost misperception and voting for public goods
+  url: https://onlinelibrary.wiley.com/doi/full/10.1111/ajae.12492
+  authors: Lang, C., Wichman, C.J., Weir, M., and Pearson-Merkowitz, S.
+  journal: American Journal of Agricultural Economics
+  year: 2025
+  abstract: >-
+    Public good provision is often determined through referendums by voters, who weigh benefits against
+    costs. However, perceptions of benefits and costs may be incorrect, which could in turn lead to voter
+    error and misallocation of public goods. Using real-world referendums, we evaluate voter perceptions
+    of the private costs of providing public goods by conducting three exit polls of New England voters
+    and an online survey of California voters. By comparing cost perceptions to actual tax incidence,
+    we find pervasive evidence that voters misperceive costs. Fewer than 20% of voters in our samples
+    reported perceived costs within 25% of estimated actual costs. These findings are unsurprising given
+    the ubiquity of opaque language explaining the financial consequences of public good referendums.
+    In addition, our analysis suggests that actual costs have no statistical bearing on voter choice,
+    but at least in the New England sample, voter approval is affected by perceived costs. Thus, a substantial
+    proportion of voters are making decisions based in part on inaccurate costs, which in some cases lead
+    to people voting against their preferences and potential misallocation of public funds. Further, researchers
+    who match voter approval with estimated actual cost are unlikely to obtain accurate cost responsiveness
+    or valuation estimates.
+  links:
+  - label: journal link
+    url: https://onlinelibrary.wiley.com/doi/full/10.1111/ajae.12492
+  - label: replication package
+    url: >-
+      https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fajae.12492&file=ajae12492-sup-0001-Supinfo.zip
+
+- icon: electricity
+  title: Smart thermostats, automation, and time-varying prices
+  url: https://www.aeaweb.org/articles?id=10.1257/app.20210618
+  authors: Blonz, J., Palmer, K., Wichman, C.J., and Wietelman, D.C.
+  journal: 'American Economic Journal: Applied Economics'
+  year: 2025
+  abstract: >-
+    Can automation complement economic incentives? We explore this question by randomly encouraging households
+    to activate a feature on their existing smart thermostat that automates responsiveness to time-of-use
+    electricity pricing. The feature reduces air conditioning use during the highest-priced afternoon
+    period, raising indoor temperatures above a household's preferred temperature, primarily for customers
+    who are typically home during the day. Customers infrequently override the feature when they experience
+    discomfort, suggesting that they are willing to trade off monetary savings for small increases in
+    discomfort. Automation thus enables low-cost changes in household energy use, with potentially large
+    electricity supply-cost reductions at scale.
+  links:
+  - label: journal link
+    url: https://www.aeaweb.org/articles?id=10.1257/app.20210618
+  - label: replication package
+    url: https://www.openicpsr.org/openicpsr/project/197966/version/V1/view
+
+- icon: recreation
+  title: Social media influences National Park visitation
+  url: https://www.pnas.org/doi/full/10.1073/pnas.2310417121
+  authors: Wichman, C.J.
+  journal: Proceedings of the National Academy of Sciences
+  year: 2024
+  abstract: >-
+    Visitation to National Parks in the United States increased by more than 25% since 2010, rising from
+    roughly 70 to 90 million annual visitors. Anecdotes suggest that this increase was driven by the advent
+    of social media in the early-to-mid 2010s, generating a new form of exposure for parks, and has led
+    to concerns about overcrowding and degradation of environmental quality. However, there is little
+    empirical evidence on the role of social media in influencing recreation decisions. Here, I construct
+    a dataset on social media exposure (SME) for each National Park and relate that exposure to changes
+    in visitation over the last two decades. High SME parks see visitation increase by 16 to 22% relative
+    to parks with less exposure, which comes with a concomitant increase in revenue. Low SME parks have
+    no, or negative, changes in visitation. These estimates account for unobserved park heterogeneity
+    and are based on an instrumental variables strategy that predicts exposure with a park's online popularity
+    prior to the social media era. Additional analysis suggests that recent social media posts that include
+    media attachments increase visitation, while posts with negative sentiment reduce visitation. These
+    results provide insight for the National Park Service—which faces more than $22 billion in deferred
+    maintenance costs and is considering policy options to manage demand—as well as for management of
+    recreation on other public lands.
+  links:
+  - label: journal link
+    url: https://www.pnas.org/doi/full/10.1073/pnas.2310417121
+  - label: replication package
+    url: https://zenodo.org/records/10444736
+
+- icon: charity
+  title: Preheating prosocial behaviour
+  url: https://academic.oup.com/ej/advance-article/doi/10.1093/ej/uead041/7191248
+  authors: Wichman, C.J. and Chan, N.W.
+  journal: Economic Journal
+  year: 2023
+  abstract: >-
+    We provide new evidence on motivations for voluntary contributions to public goods in a natural setting.
+    Using natural language processing on users' Twitter posts, we measure revealed sentiment changes before
+    and after making a donation to Wikipedia. We find strong evidence that sentiment improves in the hour
+    and minutes directly before contributing, which we call 'preheating'. Results are robust to alternative
+    fixed effects and approaches to inference and supported by a complementary online experiment with
+    randomised mood inducement among Twitter users. Preheating suggests that affective states influence
+    giving in addition to reward-seeking, utility-maximising behaviour that has been documented in other
+    contexts.
+  links:
+  - label: journal link
+    url: https://academic.oup.com/ej/advance-article/doi/10.1093/ej/uead041/7191248
+  - label: replication package
+    url: https://zenodo.org/record/7915957
+
+- icon: analysis
+  title: >-
+    RCTs against the machine: Can ML prediction methods recover experimental treatment effects?
+  url: https://www.journals.uchicago.edu/doi/10.1086/724518
+  authors: Prest, B., Wichman, C.J., and Palmer, K.
+  journal: Journal of the Association of Environmental and Resource Economists
+  year: 2023
+  abstract: >-
+    We investigate how successfully machine-learning (ML) prediction algorithms can be used to estimate
+    causal treatment effects in electricity demand applications with nonexperimental data. We use three
+    prediction algorithms—XGBoost, random forests, and LASSO—to generate counterfactuals using observational
+    data. Using those counterfactuals, we estimate nonexperimental treatment effects and compare them
+    to experimental treatment effects from a randomized experiment for electricity customers who faced
+    critical-peak pricing and information treatments. Our results show that nonexperimental treatment
+    effects based on each algorithm replicate the true treatment effects, even when only using data from
+    treated households. Additionally, when using both treatment households and nonexperimental comparison
+    households, standard two-way fixed effects regressions replicate the experimental benchmark, suggesting
+    little benefit from ML approaches over standard program evaluation methods in that setting.
+  links:
+  - label: journal link
+    url: https://www.journals.uchicago.edu/doi/10.1086/724518
+  - label: replication package
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/JXNIBA
+
+- icon: bicycle
+  title: 'Notching for free: Do cyclists reveal the opportunity cost of time?'
+  url: https://www.sciencedirect.com/science/article/pii/S0095069623000359
+  authors: Wichman, C.J. and Cunningham, B.
+  journal: Journal of Environmental Economics and Management
+  year: 2023
+  abstract: >-
+    We estimate time-for-money tradeoffs for cyclists by exploiting revealed behavior in response to a
+    bikesharing program's discontinuous, "notched" pricing structure. The cost of a bicycle trip increases
+    from $0 to $1 after 30 min. We observe cyclists adding time to their trip by checking-in at an intermediate
+    station along their route to avoid the price, thus revealing their value of saving time (VST) cycling.
+    Estimates of the VST for cycling are close to the minimum wage or roughly 20% of hourly wages implied
+    by median incomes. These estimates are smaller than comparable estimates for automobiles, likely driven
+    by leisure benefits of cycling. Although bicycle commuters exhibit somewhat larger VSTs, our results
+    across user type, time, and route-specific characteristics are relatively homogeneous, suggesting
+    a more fundamental time–-money tradeoff. Additionally, we estimate small changes along extensive margins
+    in response to a large price increase, but changes along intensive margins are virtually nonexistent.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0095069623000359
+
+- icon: water
+  title: Water affordability in the United States
+  url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032206
+  authors: Cardoso, D.S. and Wichman, C.J.
+  journal: Water Resources Research
+  year: 2022
+  abstract: >-
+    In the US, the cost of water and wastewater services is rising three-times faster than inflation.
+    Over the next 20–-25 years, required investments in water infrastructure are estimated to exceed $1
+    trillion, further increasing service costs. Combined with stagnating income levels, especially for
+    poor households, increased costs will likely aggravate water affordability issues. Here, we document
+    the extent of water affordability concerns in the US across income, geography, and race. We find that
+    10% of households face water affordability concerns, defined as expenditures on essential water and
+    sewer services greater than 4.5% of annual household income. Households in the lowest income decile
+    pay on average 6.8% of their annual income on water and sewer service. Our estimates are based on
+    a large-scale data set on water and sewer rates matched with Census block-group-level socioeconomic
+    characteristics and covering approximately 45% of the US population. We demonstrate that using median
+    household income at the county level drastically understates the extent of the water affordability
+    problem. Additionally, we find that the number of households facing affordability concerns is positively
+    associated with the proportion of black residents and negatively associated with Hispanic residents
+    even after conditioning on prices and poverty levels. Lastly, we show that self-sufficient water affordability
+    policies that provide a lump-sum rebate to low-income households and are paid for by income taxes
+    redistribute the burden borne by low-income customers with fewer unintended consequences for non-essential
+    consumption than policies that change marginal incentives for water and sewer consumption.
+  links:
+  - label: journal link
+    url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022WR032206
+  - label: replication package
+    url: https://zenodo.org/record/7425710
+
+- icon: recreation
+  title: 'Valuing nonmarket impacts of climate change on recreation: From reduced form to welfare'
+  url: https://link.springer.com/article/10.1007/s10640-021-00624-3
+  authors: Chan, N.W. and Wichman, C.J.
+  journal: Environmental and Resource Economics
+  year: 2022
+  abstract: >-
+    Nonmarket damages are largely missing from aggregate climate impact estimates, especially those related
+    to outdoor recreation. One simple approach to measuring these missing impacts is to estimate dose-response
+    functions to weather, and then to combine these functions with benefits transfer approaches to value
+    the gained or lost recreational opportunities. In this paper, we analyze the potential and shortcomings
+    of such an approach. Although seemingly simplistic, we show that this approach has attractive theoretical
+    properties and can provide exact or conservative estimates of surplus changes under standard assumptions
+    that are commonly used in the valuation literature. We assess the accuracy of this approximation in
+    the context of several prior studies of environmental quality changes, and we also use this framework
+    to generate illustrative climate impacts for outdoor recreation using nationally representative time-use
+    data.
+  links:
+  - label: journal link
+    url: https://link.springer.com/article/10.1007/s10640-021-00624-3
+
+- icon: climate
+  title: >-
+    What should we be teaching students about the economics of climate change: Is there a consensus?
+  url: https://www.nowpublishers.com/article/Details/IRERE-142
+  authors: Lewis, L. and Wichman, C.J.
+  journal: International Review of Environmental and Resource Economics
+  year: 2021
+  abstract: >-
+    Research on the economics of climate change has advanced drastically in the last 20 years, but how
+    has treatment of climate change evolved in the classroom? Many economics, environmental studies, and
+    public policy departments now offer climate economics and climate policy courses, but it is unclear
+    what topics are covered, what resources are used, and with what knowledge students are expected to
+    walk away. In this paper, we assess what topics are (or should be) taught in climate economics courses,
+    how those topics have shifted over time, and what learning goals are articulated for students. Our
+    assessment is based on a review of common teaching materials, an informal collection of syllabi, and
+    the results from a survey of environmental and resource economists. Overall, there is a reasonable
+    degree of consensus on the key topics for inclusion across survey respondents, although some topics
+    may complement or crowd out those in standard courses in environmental and resource economics. Despite
+    relatively broad consensus on topics, we find that climate economics courses can diverge greatly in
+    practice, perhaps because there is no central teaching resource used across courses. We conclude constructively
+    by proposing a set of learning goals that instructors can draw from and build upon, which we hope
+    will aid in developing shared expectations for what students will learn in a climate economics course.
+  links:
+  - label: journal link
+    url: https://www.nowpublishers.com/article/Details/IRERE-142
+
+- icon: water
+  title: 'Clustered into control: Heterogeneous causal impacts of water infrastructure failure'
+  url: https://onlinelibrary.wiley.com/doi/10.1111/ecin.12975
+  authors: Cunningham, B., LaRiviere, J., and Wichman, C.J.
+  journal: Economic Inquiry
+  year: 2021
+  abstract: >-
+    We estimate economic impacts from decaying water infrastructure in the United States. Using water
+    main breaks in Washington, DC, and a yearlong panel of hourly traffic speeds, we estimate causal effects
+    of water main failures on traffic congestion. We use k-means clustering to create clusters of streets
+    that are similar to each other: treated observations are compared to other units in the cluster. We
+    identify heterogeneous treatment effects algorithmically while retaining straightforward standard
+    error calculations. We find strong evidence of heterogeneous treatment effects across clusters but
+    small welfare impacts of water main breaks on traffic patterns overall.
+  links:
+  - label: journal link
+    url: https://onlinelibrary.wiley.com/doi/10.1111/ecin.12975
+
+- icon: bicycle
+  title: 'Climate change and recreation: Evidence from North American cycling'
+  url: https://link.springer.com/article/10.1007%2Fs10640-020-00420-5
+  authors: Chan, N.W. and Wichman, C.J.
+  journal: Environmental and Resource Economics
+  year: 2020
+  abstract: >-
+    There is extensive research documenting the economic consequences of climate change, yet our understanding
+    of climate impacts on nonmarket activities remains incomplete. Here, we investigate the effect of
+    weather on recreation demand. Using data from 27 million bicycle trips in 16 North American cities,
+    we estimate how outdoor recreation responds to daily weather fluctuations. We find empirically that
+    cyclists dislike cold temperatures much more than hot temperatures, suggesting potential gains from
+    warming. However, the overall response to extreme heat is mitigated, in part, by intraday adaptation
+    towards recreating during cooler times of day. Combining these estimates with time-use survey data
+    and climate projections, our models suggest annual surplus gains of $894 million from climate-induced
+    cycling by mid-century.
+  links:
+  - label: journal link
+    url: https://link.springer.com/article/10.1007%2Fs10640-020-00420-5
+  - label: blog
+    url: >-
+      https://www.resources.org/common-resources/how-will-climate-change-affect-outdoor-recreation/
+
+- icon: analysis
+  title: Elasticities and the inverse hyperbolic sine transformation
+  url: https://onlinelibrary.wiley.com/doi/abs/10.1111/obes.12325
+  authors: Bellemare, M.F. and Wichman, C.J.
+  journal: Oxford Bulletin of Economics and Statistics
+  year: 2020
+  abstract: >-
+    Applied econometricians frequently apply the inverse hyperbolic sine (or arcsinh) transformation to
+    a variable because it approximates the natural logarithm of that variable and allows retaining zero-valued
+    observations. We provide derivations of elasticities in common applications of the inverse hyperbolic
+    sine transformation and show empirically that the difference in elasticities driven by ad hoc transformations
+    can be substantial. We conclude by offering practical guidance for applied researchers.
+  links:
+  - label: journal link
+    url: https://onlinelibrary.wiley.com/doi/abs/10.1111/obes.12325
+  - label: replication package
+    url: https://github.com/cjwichman/ihs
+
+- icon: climate
+  title: Interpreting nonlinear semi-elasticities in reduced-form climate damage estimation
+  url: https://link.springer.com/article/10.1007/s10584-018-2197-z
+  authors: Wichman, C.J.
+  journal: Climatic Change
+  year: 2018
+  abstract: >-
+    Observed changes in weather can reveal marginal impacts of climate change on economic outcomes and
+    the potential for adaptation. When modeling the nonlinear relationship between weather and changes
+    in economic outcomes empirically, model choice can confound the interpretation of marginal and percentage
+    effects and their respective confidence intervals. I present a simple solution for better characterizing
+    semi-elasticities of nonlinear climate damages, and evaluate its relevance in interpreting empirical
+    climate damages. For small marginal effects, the implications of this interpretation error is small;
+    for larger effects, however, the misinterpretation error can be substantial.
+  links:
+  - label: journal link
+    url: https://link.springer.com/article/10.1007/s10584-018-2197-z
+
+- icon: electricity
+  title: >-
+    Does water scarcity shift the electricity generation mix toward fossil fuels? Empirical evidence from
+    the United States
+  url: https://www.sciencedirect.com/science/article/pii/S0095069616305617
+  authors: Eyer, J. and Wichman, C.J.
+  journal: Journal of Environmental Economics and Management
+  year: 2018
+  abstract: >-
+    Water withdrawals for the energy sector are the largest use of fresh water in the United States. Using
+    an econometric model of monthly plant-level electricity generation levels between 2001 and 2012, we
+    estimate the effect of water scarcity on the US electricity fuel mix. We find that hydroelectric generation
+    decreases substantially in response to drought, although this baseline generation is offset primarily
+    by natural gas, depending on the geographic region. We provide empirical evidence that drought can
+    increase emissions of CO2 and local pollutants. We quantify the social costs of water scarcity to
+    be $330,000 per month for each plant that experiences a one-standard deviation increase in water scarcity
+    (2015 dollars), a relationship that persists under future projections of water scarcity.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0095069616305617
+
+- icon: bicycle
+  title: 'Bicycle infrastructure and traffic congestion: Evidence from DC''s Capital Bikeshare'
+  url: https://www.sciencedirect.com/science/article/pii/S0095069616300420
+  authors: Hamilton, T.L. and Wichman, C.J.
+  journal: Journal of Environmental Economics and Management
+  year: 2018
+  abstract: >-
+    This study explores the impact of bicycle-sharing infrastructure on urban transportation. We estimate
+    a causal effect of the Capital Bikeshare on traffic congestion in the metropolitan Washington, D.C.,
+    area. We exploit a unique traffic dataset that is finely defined on a spatial and temporal scale.
+    Our approach examines within-city commuting decisions as opposed to traffic patterns on major thruways.
+    Empirical results suggest that the availability of a bikeshare reduces traffic congestion upwards
+    of 4% within a neighborhood. In addition, we estimate heterogeneous treatment effects using panel
+    quantile regression. Results indicate that the congestion-reducing impact of bikeshares is concentrated
+    in highly congested areas.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0095069616300420
+
+- icon: water
+  title: 'Information provision and consumer behavior: A natural experiment in billing frequency'
+  url: https://www.sciencedirect.com/science/article/pii/S0047272717300804
+  authors: Wichman, C.J.
+  journal: Journal of Public Economics
+  year: 2017
+  abstract: >-
+    In this study, I estimate a causal effect of increased billing frequency on consumer behavior. I exploit
+    a natural experiment in which residential water customers switched exogenously from bimonthly to monthly
+    billing. Customers increase consumption by 3.5–5% in response to more frequent information. This result
+    is reconciled in models of price and quantity uncertainty, where increases in billing frequency reduce
+    the distortion in consumer perceptions. Using treatment effects as sufficient statistics, I calculate
+    consumer welfare gains equivalent to 0.5–1% of annual water expenditures. Heterogeneous treatment
+    effects suggest increases in outdoor water use.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0047272717300804
+
+- icon: analysis
+  title: A cautionary tale on using panel data estimators to measure program impacts
+  url: https://www.sciencedirect.com/science/article/pii/S016517651630489X
+  authors: Wichman, C.J. and Ferraro, P.J.
+  journal: Economics Letters
+  year: 2017
+  abstract: >-
+    TWe compare experimental and nonexperimental estimates from a social and informational messaging experiment.
+    Our results show that applying a fixed effects estimator in conjunction with matching to pre-process
+    nonexperimental comparison groups cannot replicate an experimental benchmark, despite parallel pre-intervention
+    trends and good covariate balance. The results are a stark reminder about the role of untestable assumptions–-in
+    our case, conditional bias stability-–in drawing causal inferences from observational data, and the
+    dangers of relying on single studies to justify program scaling-up or canceling.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S016517651630489X
+  - label: blog
+    url: >-
+      https://www.resources.org/common-resources/the-challenge-of-measuring-water-conservation-programs/
+  - label: replication package
+    url: https://github.com/cjwichman/matchingpanel
+
+- icon: publicgoods
+  title: Incentives, green preferences, and private provision of impure public goods
+  url: https://www.sciencedirect.com/science/article/pii/S0095069616300699
+  authors: Wichman, C.J.
+  journal: Journal of Environmental Economics and Management
+  year: 2016
+  abstract: >-
+    Pro-environmental preferences are being used increasingly in environmental policy. In this paper,
+    I consider the role of heterogeneous green preferences for private provision of environmental goods
+    that have both private and public characteristics. Under different assumptions of information available
+    to a regulator, I characterize equilibrium properties of several mechanisms. I find incentive-compatible
+    Nash equilibria that provide socially optimal public goods provision when the regulator can enforce
+    individual consumption contracts, as well as when reported consumption contracts are supplemented
+    with group penalties. Throughout the paper, I ground the exposition with examples of consumer behavior
+    in the context of green electricity programs and goal setting for energy conservation.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0095069616300699
+
+- icon: water
+  title: 'Conservation policies: Who responds to price and who responds to prescription?'
+  url: https://www.sciencedirect.com/science/article/pii/S0095069616301243
+  authors: Wichman, C.J., Taylor, L.O., and von Haefen, R.H.
+  journal: Journal of Environmental Economics and Management
+  year: 2016
+  abstract: >-
+    The efficiency properties of price and nonprice instruments for conservation in environmental policy
+    are well understood. However, there is little evidence comparing the effectiveness of these instruments,
+    especially when considering water resource management. We exploit a rich panel of residential water
+    consumption data to examine heterogeneous responses to both price and nonprice conservation policies
+    during times of drought while controlling for unobservable household characteristics. Our empirical
+    models suggest that among owners of detached, single-family homes in six North Carolina municipalities,
+    relatively low-income households are more sensitive to price and relatively high-consumption households
+    are less sensitive to price. However, prescriptive policies such as restrictions on outdoor water
+    use result in uniform responses across income levels, while simultaneously targeting reductions from
+    households with irrigation systems and historically high consumption.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0095069616301243
+
+- icon: water
+  title: 'Perceived price in residential water demand: Evidence from a natural experiment'
+  url: https://www.sciencedirect.com/science/article/pii/S0167268114000560
+  authors: Wichman, C.J.
+  journal: Journal of Economic Behavior &amp; Organization
+  year: 2014
+  abstract: >-
+    Under complicated billing structures, the price to which consumers respond remains inconclusive. In
+    this paper, I exploit a quasi-experiment to estimate a causal effect of price for residential water
+    customers during the introduction of increasing block rates for a North Carolina utility. Perceived
+    price is identified through a billing anomaly in which changes in marginal and average prices move
+    in opposite directions. Empirical results contribute evidence that residential water customers respond
+    to average price. Average price elasticity estimates vary from −0.43 to −1.14 across the distribution
+    of consumption in triple-difference models, with an estimate of −0.31 in the tightest bandwidth of
+    regression discontinuity specifications.
+  links:
+  - label: journal link
+    url: https://www.sciencedirect.com/science/article/pii/S0167268114000560

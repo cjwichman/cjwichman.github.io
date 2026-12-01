@@ -1,0 +1,37 @@
+# Research in progress.
+
+# Fields: icon (analysis, bicycle, charity, climate, electricity, publicgoods, recreation, snow, water),
+# title, url (optional, links the title), authors, journal or outlet or status, year,
+# abstract (optional, adds the + toggle), links (optional list of label and url).
+# Text is inserted as HTML, so write & as &amp; and use tags such as <em> where needed.
+# hidden: true keeps an entry in this file and off the page.
+
+- icon: climate
+  title: Are environmental values cyclical?
+  authors: Wichman, C.J.
+
+- icon: water
+  title: 'Complementary conservation: Estimating energy benefits from water conservation'
+  authors: Wichman, C.J. and Wietelman, D.
+
+- icon: water
+  title: >-
+    Behavioral responses to two-part tariffs: Evidence from the introduction of volumetric water pricing
+  authors: Patel, P.M., Brent, D., and Wichman, C.J.
+
+- icon: water
+  title: 'Groundwater scarcity and maternal health: Evidence from India'
+  authors: Kamble, V. and Wichman, C.J.
+
+- icon: bicycle
+  title: 'Ride or die: Did ridesharing services kill active and public transit?'
+  authors: Hritan, E.H. and Wichman, C.J.
+
+- icon: electricity
+  title: >-
+    Experimental evidence on the voluntary adoption and demand response to time-varying electricity rates
+  authors: Brent, D., Eisner, N., La Nauze, A., and Wichman, C.J.
+
+- icon: bicycle
+  title: The economics of decarbonizing transportation through active transit
+  authors: Wichman, C.J.

@@ -1,0 +1,91 @@
+# Working papers.
+
+# Fields: icon (analysis, bicycle, charity, climate, electricity, publicgoods, recreation, snow, water),
+# title, url (optional, links the title), authors, journal or outlet or status, year,
+# abstract (optional, adds the + toggle), links (optional list of label and url).
+# Text is inserted as HTML, so write & as &amp; and use tags such as <em> where needed.
+# hidden: true keeps an entry in this file and off the page.
+
+- icon: electricity
+  title: The potential and limitations of consumer-facing energy policy
+  authors: Chan, N., Jacobsen, G., Kaffine, D., and Wichman, C.J.
+  status: R&amp;R, Review of Environmental Economics and Policy
+  abstract: >-
+    Many energy policies seek to directly impact consumer decision-making regarding energy usage, but
+    are neither command-and-control policies nor broad market-based policies. These “consumer-facing energy
+    policies” (CFEPs) often take the form of subsidies for specific consumer goods or directly target
+    consumer decision-making through informational or behavioral channels. Here, we synthesize the literature
+    on CFEPs, with a focus on providing lessons for policy makers and an agenda for researchers. We make
+    the case that CFEPs are widespread, politically attractive, often economically inefficient and regressive,
+    and can at best account for a small fraction of the emissions reductions needed to address climate
+    change.
+
+- icon: water
+  title: Conservation and distributional consequences of pricing scarce water during droughts
+  authors: Wietelman, D., Wichman, C.J., and Brent, D.
+  status: R&amp;R, Journal of the Association of Environmental and Resource Economists
+  abstract: >-
+    Using price incentives to allocate scarce resources is a core tenet of economics but may result in
+    unpalatable distributional outcomes. We analyze the efficacy of prices as a means of inducing water
+    conservation during severe drought by studying the introduction of surcharges enacted within existing
+    nonlinear rate structures. Embedding machine learning counterfactual prediction methods within a demand
+    framework to isolate exogenous price variation, we find evidence that households exhibit a significant
+    demand response despite the temporary nature of surcharges. However, further investigation reveals
+    that surcharges alone cannot explain a majority of the conservation observed despite steep price increases.
+    "Budget-based" rates undercut scarcity signals by shielding large users from binding price increases,
+    and surcharges themselves do little to reduce the regressivity of water expenditures. Simpler rate
+    structures can dominate along equity dimensions, and their progressivity can be enhanced via lump-sum
+    transfers within the rate structure.
+  links:
+  - label: RFF working paper, March 2025
+    url: >-
+      https://www.rff.org/publications/working-papers/conservation-and-distributional-consequences-of-pricing-scarce-water-during-droughts/
+
+- icon: climate
+  title: Do hyperlocal regulations hinder green technology adoption?
+  authors: Aglar, V.C., Oliver, M.E., and Wichman, C.J.
+  status: Working paper
+
+- icon: electricity
+  title: Decomposing racial gaps in energy expenditures
+  authors: Aglar, M.A., Harris, R.I., and Wichman, C.J.
+  status: Working paper
+
+- icon: water
+  title: >-
+    Do behavioral nudges interact with prevailing economic incentives? Pairing experimental and quasi-experimental
+    evidence from water consumption
+  authors: Brent, D. and Wichman, C.J.
+  status: Working paper
+  abstract: >-
+    Behavioral nudges are popular instruments to promote prosocial behavior, particularly in settings
+    with unpriced externalities. Nudges may interact with existing incentives, however, by crowding out
+    intrinsic motivation or increasing price salience. We investigate the interaction of prices and nudges
+    for water conservation by evaluating a randomized behavioral treatment on top of exogenous variation
+    in marginal prices introduced by lot-size thresholds in nonlinear water rate structures. We find no
+    consistent evidence that social comparisons generate more conservation among households that face
+    larger monetary cost savings. Higher prices cause small and insignificant decreases in the magnitude
+    of the behavioral treatment effect. Our results suggest that behavioral nudges can work when monetary
+    incentives are small or lack salience.
+  links:
+  - label: RFF working paper, January 2022
+    url: >-
+      https://www.rff.org/publications/working-papers/do-behavioral-nudges-interact-with-prevailing-economic-incentives-pairing-experimental-and-quasi-experimental-evidence-from-water-consumption/
+
+- icon: water
+  title: Efficiency, equity, and cost-recovery tradeoffs in municipal water pricing
+  authors: Wichman, C.J.
+  status: Working paper
+  abstract: >-
+    Municipal water utilities adopt nonlinear rate structures to jointly recover costs, encourage conservation,
+    and reduce burdens on low-income customers. However, these rates may generate allocative inefficiencies
+    and fail to achieve their goals. Using rate structure and municipal finance data for more than 700
+    utilities, I show that prices are discounted severely for low levels of consumption within nonlinear
+    rate structures, leading to suboptimal usage and budget deficits, particularly in poorer and smaller
+    communities. Marginal-cost pricing corrects allocative inefficiencies and generates meaningful revenue
+    gains, while equity and fixed cost-recovery goals are better served through progressive fixed fees
+    or intragovernmental transfers.
+  links:
+  - label: Current draft, March 2026
+    url: >-
+      https://www.dropbox.com/scl/fi/c6a73y5lt1ou2h6p3clzy/wichman_water_pricing_2026_v1_public.pdf?rlkey=7gkavic8ilfdzyh32cwsi4333&dl=0

@@ -1,0 +1,149 @@
+# Other writing and publications, newest first.
+
+# Fields: icon (analysis, bicycle, charity, climate, electricity, publicgoods, recreation, snow, water),
+# title, url (optional, links the title), authors, journal or outlet or status, year,
+# abstract (optional, adds the + toggle), links (optional list of label and url).
+# Text is inserted as HTML, so write & as &amp; and use tags such as <em> where needed.
+# hidden: true keeps an entry in this file and off the page.
+
+- icon: charity
+  title: Donors who feel upbeat are more likely to give to charity – new research
+  url: >-
+    https://theconversation.com/donors-who-feel-upbeat-are-more-likely-to-give-to-charity-new-research-208537
+  authors: Chan, N.W. and Wichman, C.J.
+  outlet: The Conversation
+  year: 2023
+
+- icon: water
+  title: The unequal burdens of water scarcity
+  url: https://www.nature.com/articles/s44221-022-00016-x
+  authors: Wichman, C.J.
+  outlet: Nature Water, Issue 1
+  year: 2023
+
+- icon: electricity
+  title: >-
+    Using prices, automation, and data to shape electricity demand and integrate renewables into the grid
+  url: >-
+    https://www.rff.org/publications/reports/using-prices-automation-and-data-to-shape-electricity-demand-and-integrate-renewables-into-the-grid/
+  authors: Wietelman, D., Palmer, K., and Wichman, C.J.
+  outlet: Resources for the Future Report
+  year: 2022
+
+- icon: water
+  title: A history of water resources research at Resources for the Future
+  url: >-
+    https://www.resources.org/archives/short-history-water-resources-research-resources-future/
+  authors: Wichman, C.J. and Wietelman, D.C.
+  outlet: Resources, No. 201
+  year: 2019
+
+- icon: recreation
+  title: 'Overcrowding in national parks: Seeing the forest for the trees with better data'
+  url: >-
+    https://www.resources.org/archives/overcrowding-in-national-parks-seeing-the-forest-for-the-trees-with-better-data/
+  authors: Walls, M., Wichman, C.J., and Ankney, K.
+  outlet: Resources, No. 199
+  year: 2018
+
+- icon: recreation
+  title: 'Nature-based recreation: Understanding campsite reservations in National Parks'
+  url: https://media.rff.org/archive/files/document/file/CampsiteReservations_Report_Final.pdf
+  authors: Walls, M., Wichman, C.J., and Ankney, K.
+  outlet: Resources for the Future Report
+  year: 2018
+
+- icon: water
+  title: 'California''s water: Water for cities'
+  url: https://www.ppic.org/publication/californias-water-water-for-cities/
+  authors: >-
+    Hanak, E., Lund, J., Mitchell, D., Ajami, N., Baerenklau, K., Schwabe, K., Sedlak, D., Escriva-Bou,
+    A., Wichman, C.J., McCann, H., and Jassby, D.
+  outlet: Public Policy Institute of California
+  year: 2018
+
+- icon: climate
+  title: 'The strategic costs of carbon emissions: Global versus domestic policy considerations'
+  url: >-
+    https://www.resources.org/archives/the-strategic-costs-of-carbon-emissions-global-versus-domestic-policy-considerations/
+  authors: Wichman, C.J.
+  outlet: Resources, No. 195
+  year: 2017
+
+- icon: analysis
+  title: Information and environmental policy
+  url: https://www.journals.uchicago.edu/doi/pdfplus/10.1086/690613
+  authors: Wichman, C.J.
+  outlet: >-
+    Journal of the Association of Environmental and Resource Economists, vol. 4, no. 1 (dissertation abstract)
+  year: 2017
+
+- icon: climate
+  title: 'Valuing climate damages: Updating estimation of the social cost of carbon dioxide'
+  url: >-
+    https://www.nap.edu/catalog/24651/valuing-climate-damages-updating-estimation-of-the-social-cost-of
+  authors: National Academies of Sciences, Engineering, and Medicine
+  outlet: The National Academies Press
+  year: 2017
+
+- icon: water
+  title: 'Book review: Thirst for Power: Energy, Water, and Human Survival'
+  url: https://www.worldscientific.com/doi/abs/10.1142/S2382624X16800072?journalCode=wep
+  authors: Wichman, C.J.
+  outlet: Water Economics and Policy
+  year: 2016
+
+- icon: water
+  title: 'California''s water: Water for cities'
+  url: https://www.ppic.org/wp-content/uploads/R_1016EH3R.pdf
+  authors: >-
+    Hanak, E., Baerenklau, K., Escriva-Bou, A., Lund, J., Schwabe, K., Ajami, N., DeShazo, J.R., Mitchell,
+    D., Saphores, J.D., Sedlak, D., and Wichman, C.J.
+  outlet: Public Policy Institute of California
+  year: 2016
+
+- icon: water
+  title: 'Water conservation policies: Prices versus restrictions'
+  url: >-
+    https://www.resources.org/archives/water-conservation-policies-prices-versus-restrictions/
+  authors: Wichman, C.J.
+  outlet: Resources, No. 193
+  year: 2016
+
+- icon: climate
+  title: >-
+    Assessment of approaches to updating the social cost of carbon: Phase 1 report on a near-term update
+  url: >-
+    https://www.nap.edu/catalog/21898/assessment-of-approaches-to-updating-the-social-cost-of-carbon
+  authors: National Academies of Sciences, Engineering, and Medicine
+  outlet: The National Academies Press
+  year: 2016
+
+- icon: bicycle
+  title: 'Commentary: Does bicycle infrastructure reduce traffic congestion?'
+  url: >-
+    https://www.resources.org/archives/commentary-does-bicycle-infrastructure-reduce-traffic-congestion/
+  authors: Wichman, C.J.
+  outlet: Resources, No. 191
+  year: 2016
+
+- icon: climate
+  title: Macroeconomic effects of carbon taxes
+  url: >-
+    https://www.elibrary.imf.org/view/IMF071/21375-9781138825369/21375-9781138825369/21375-9781138825369.xml
+  authors: Williams III, R.C. and Wichman, C.J.
+  outlet: >-
+    Implementing a US Carbon Tax: Challenges and Debates, Routledge Explorations in Environmental Economics
+  year: 2015
+
+- title: Technical assistance for sustainable urban water use
+  authors: Hughes, J., Tiger, M., Eskaf, S., Boyle, C., and Wichman, C.J.
+  outlet: Water Resources Research Institute of the University of North Carolina
+  year: 2012
+  hidden: true
+
+- title: 'An assessment of U.S. air quality policy: Past, present, and future'
+  authors: Wichman, C.J.
+  outlet: Proceedings of the New York State Economics Association, vol. 1
+  year: 2008
+  hidden: true

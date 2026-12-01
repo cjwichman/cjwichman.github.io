@@ -1,0 +1,208 @@
+# News and press, grouped by topic, newest first within a topic.
+# Story fields: outlet, date (MM.DD.YYYY, in quotes), title (without the surrounding quotation marks),
+# url (optional).
+# For a line that does not fit that pattern, use a single html field with the full line.
+
+- topic: national parks & recreation
+  stories:
+  - outlet: CNN
+    date: "07.10.2026"
+    title: >-
+      ‘L.A. at rush hour.’ ‘Disney World.’ American national parks feeling the strain this summer
+    url: https://www.cnn.com/2026/07/10/travel/travel-national-parks-strain-summer-crowds
+  - outlet: The Nevada Independent
+    date: "09.12.2024"
+    title: 'Indy Environment: Tahoe''s greatest challenges? Managing transportation and tourism'
+    url: >-
+      https://thenevadaindependent.com/article/indy-environment-tahoes-greatest-challenges-managing-transportation-and-tourism
+  - outlet: KDNK
+    date: "09.11.2024"
+    title: Social media stampede for beautiful views
+    url: https://www.kdnk.org/local-news/2024-09-11/social-media-stampede-for-beautiful-views
+  - outlet: Los Angeles Times
+    date: "09.01.2024"
+    title: This Joshua Tree search and rescue team tries to head off calamity before it strikes
+    url: >-
+      https://www.latimes.com/environment/story/2024-09-01/joshua-tree-search-and-rescue-team-works-to-prevent-calamity
+  - outlet: The Guardian
+    date: "08.18.2024"
+    title: >-
+      The number of hikers visiting US national parks is increasing. So is the challenge of keeping them
+      safe
+    url: >-
+      https://www.theguardian.com/environment/article/2024/aug/18/national-park-hiker-safety-yosemite-half-dome
+  - outlet: Resources Radio
+    date: "07.09.2024"
+    title: Loved to Death? Social Media and Rising Visitation to National Parks, with Casey Wichman
+    url: >-
+      https://www.resources.org/resources-radio/loved-to-death-social-media-and-rising-visitation-to-national-parks-with-casey-wichman/
+  - outlet: Outside Magazine
+    date: "06.04.2024"
+    title: A New Study Finds Crowds at National Parks May Be Due to Social Media
+    url: >-
+      https://www.outsideonline.com/outdoor-adventure/hiking-and-backpacking/national-parks-social-media/
+  - outlet: Men's Journal
+    date: "05.18.2024"
+    title: Study Finds the Impact Social Media Is Having on U.S. National Parks
+    url: https://www.mensjournal.com/news/social-media-increasing-visitors-national-parks
+  - outlet: CBS News (Minneapolis)
+    date: "05.17.2024"
+    title: Social media is boosting national park visits, study finds
+    url: >-
+      https://www.cbsnews.com/minnesota/video/social-media-is-boosting-national-park-visits-study-finds/
+  - outlet: Alaska Public Media
+    date: "05.16.2024"
+    title: New study says social media drives visitation in national parks, especially in Alaska
+    url: >-
+      https://alaskapublic.org/2024/05/16/new-study-says-social-media-drives-visitation-in-national-parks-especially-in-alaska/
+  - outlet: Sierra (The Magazine of the Sierra Club)
+    date: "05.10.2024"
+    title: Are Social Media Videos Ruining the National Park Experience?
+    url: >-
+      https://www.sierraclub.org/sierra/are-social-media-videos-ruining-national-park-experience
+  - outlet: Mountain West News Bureau
+    date: "04.15.2024"
+    title: >-
+      Social media steers more visitors to national parks in Mountain West and beyond, study finds
+    url: >-
+      https://www.kunr.org/local-stories/2024-04-15/social-media-more-visitors-national-parks-mountain-west-study
+  - outlet: Outdoors.com
+    date: "04.03.2024"
+    title: Influencers Are Driving National Park Visitation—How Do We Feel About This?
+    url: >-
+      https://outdoors.com/influencers-are-driving-national-park-visitation-how-do-we-feel-about-this/
+
+- topic: charitable giving
+  stories:
+  - outlet: Quartz
+    date: "08.04.2023"
+    title: People who donate to charity seem to have one thing in common.
+    url: https://qz.com/people-who-donate-to-charity-seem-to-have-one-thing-in-1850707028
+  - outlet: Associated Press
+    date: "08.03.2023"
+    title: >-
+      Does being in a good mood make you more generous? Researchers say yes and charities should take
+      note.
+    url: >-
+      https://apnews.com/article/good-moods-generous-sadvertising-study-a123ff1f78f2eea38b12a7086a127316
+  - outlet: Fortune
+    date: "08.03.2023"
+    title: >-
+      Beyond 'sadvertising': Charitable giving is more likely if potential donors are in a good mood,
+      research suggests.
+    url: >-
+      https://fortune.com/2023/08/03/charitable-giving-more-likely-if-potential-donors-in-good-mood-research-suggests/
+
+- topic: water
+  stories:
+  - outlet: Boston Globe
+    date: "03.03.2025"
+    title: Rising water bills could swamp household budgets.
+    url: https://www.bostonglobe.com/2025/03/03/business/water-bills-boston-massachusetts-rising/
+  - outlet: Inside Climate News
+    date: "06.17.2023"
+    title: >-
+      As the Colorado River Declines, Water Scarcity and the Hunt for New Sources Drive up Rates
+    url: https://insideclimatenews.org/news/17062023/colorado-river-rising-water-rates/
+  - outlet: New Scientist
+    date: "11.10.2022"
+    title: When water runs short, how do you get people to use their fair share?
+    url: >-
+      https://www.newscientist.com/article/2346476-when-water-runs-short-how-do-you-get-people-to-use-their-fair-share/
+  - outlet: China Daily
+    date: "07.19.2022"
+    title: Water affordability affects low-income US communities.
+    url: https://epaper.chinadaily.com.cn/a/202207/19/WS62d5d81ba3109375516edb66.html
+  - outlet: Politico
+    date: "03.17.2016"
+    title: Allow only a glass half full, or charge more to fill it up?
+    url: >-
+      https://www.politico.com/tipsheets/morning-energy/2016/03/pro-morning-energy-wolff-213261
+  - outlet: Vox
+    date: "12.20.2014"
+    title: One small study that explodes the myth that inequality is efficient
+    url: https://www.vox.com/2014/12/20/7423505/inequality-market-prices
+  - outlet: The Washington Post
+    date: "09.24.2014"
+    title: Why inequality makes it harder to stop climate change
+    url: >-
+      https://www.washingtonpost.com/news/storyline/wp/2014/09/24/why-inequality-makes-it-harder-to-stop-climate-change/
+
+- topic: energy & climate policy
+  stories:
+  - outlet: Atlanta Journal Constitution
+    date: "06.12.2025"
+    title: This tiny Georgia town worries cut in federal incentives will burst its bubble
+    url: >-
+      https://www.ajc.com/politics/2025/06/this-tiny-georgia-town-worries-cut-in-federal-incentives-will-burst-its-bubble/
+  - outlet: New York Times
+    date: "01.13.2025"
+    title: Are Smart Thermostats Worth the Money?
+    url: https://www.nytimes.com/2025/01/13/climate/are-smart-thermostats-worth-it.html
+  - outlet: The Conversation
+    date: "07.26.2023"
+    title: >-
+      Persuading businesses and people to reduce climate emissions is key to slowing climate change
+    url: >-
+      https://theconversation.com/persuading-businesses-and-people-to-reduce-climate-emissions-is-key-to-slowing-climate-change-research-based-techniques-and-new-approaches-from-the-behavioral-sciences-can-show-how-to-do-it-208998
+  - outlet: AARP
+    date: "06.01.2021"
+    title: What You Need to Know About Climate Change
+    url: https://www.aarp.org/politics-society/history/info-2021/climate-change.html
+  - html: >-
+      National Academies of Sciences' Report, "Valuing Climate Damages," cited in President Biden's <a
+      href="https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2021/01/20/executive-order-protecting-public-health-and-environment-and-restoring-science-to-tackle-climate-crisis/"
+      target="_blank">Executive Order on Protecting Public Health and the Environment</a> [01.20.2021]
+  - outlet: Bloomberg
+    date: "07.26.2019"
+    title: 'Navigator: Baby It''s Hot Outside.'
+    url: https://www.bloomberg.com/news/articles/2019-07-26/navigator-baby-it-s-hot-outside
+  - outlet: CityLab
+    date: "07.26.2019"
+    title: It's getting too damn hot to have fun in the summer
+    url: >-
+      https://www.citylab.com/life/2019/07/climate-change-extreme-weather-summer-outdoor-recreation/594670/
+  - outlet: The Washington Post
+    date: "12.12.2017"
+    title: The Energy 202
+    url: >-
+      https://www.washingtonpost.com/news/powerpost/paloma/the-energy-202/2017/12/12/the-energy-202-roy-moore-is-seen-as-extreme-by-many-republicans-but-not-on-climate-change/5a2ee3c330fb0469e883fb15/
+  - outlet: Axios
+    date: "12.11.2017"
+    title: 'One interesting thing: bike-sharing and global warming'
+    url: https://www.axios.com/generate-2516096405.html
+  - outlet: Vox
+    date: "10.17.2017"
+    title: Scott Pruitt's quest to kill Obama's climate regulations is deeply shady
+    url: >-
+      https://www.vox.com/energy-and-environment/2017/10/17/16481058/epa-pruitt-obama-climate-regulations-shady
+  - outlet: Utility Dive
+    date: "08.31.2017"
+    title: 'Carbon Calculus: More States Are Adding Carbon Costs to Utility Planning Guidelines'
+    url: >-
+      https://www.utilitydive.com/news/carbon-calculus-more-states-are-adding-carbon-costs-to-utility-planning-gu/503613/
+
+- topic: urban transportation
+  stories:
+  - html: >-
+      Interview on <strong>KJZZ</strong> (Phoenix Public Radio) [01.17.2018] <a href="https://kjzz.org/content/593820/bike-share-industry-evolution-playing-out-phoenix-metro-area"
+      target="_blank">"Bike Share Industry Evolution Playing Out In Phoenix Metro Area"</a>
+  - outlet: The Economist
+    date: "12.21.2017"
+    title: How bike-sharing conquered the world
+    url: >-
+      https://www.economist.com/news/christmas-specials/21732701-two-wheeled-journey-anarchist-provocation-high-stakes-capitalism-how
+  - outlet: Gas2.org
+    date: "09.18.2015"
+    title: Bikesharing Programs Shown To Cut Traffic Congestion
+  - outlet: Curbed DC
+    date: "09.14.2015"
+    title: Capital Bikeshare is Booming—and Helping Traffic Too
+  - outlet: Vox
+    date: "09.06.2015"
+    title: 'Study: Bike Share Has (Slightly) Reduced Congestion in Washington, DC'
+    url: https://www.vox.com/2015/9/6/9263307/bike-share-traffic
+  - outlet: WTOP
+    date: "08.27.2015"
+    title: 'Study: Capital Bikeshare Easing Local Traffic Woes'
+    url: https://wtop.com/dc/2015/08/study-capital-bikeshare-easing-local-traffic-woes/

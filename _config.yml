@@ -1,0 +1,6 @@
+# GitHub Pages builds this site with Jekyll on every push.
+# index.html is the page template. Content lives in _data/*.yml.
+title: casey j. wichman
+url: https://www.caseyjwichman.com
+exclude:
+  - README.md

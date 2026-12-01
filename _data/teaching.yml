@@ -1,0 +1,46 @@
+# Courses, grouped under a heading.
+# Course fields: title, institution (optional), terms, website (optional, written without https://www.),
+# note (optional, one line), notes (optional, a bulleted list).
+# Enrollment goes in parentheses after each term.
+# hidden: true keeps a course in this file and off the page.
+
+- heading: georgia institute of technology
+  courses:
+  - title: ECON 2100 — Economics &amp; Policy
+    terms: Spring 2021 (141), Spring 2022 (169), Spring 2024 (59), Fall 2024 (75)
+    note: Spring 2021 Class of 1934 CIOS Honor Roll
+  - title: ECON 4210 — Economics of Climate Change
+    terms: >-
+      Fall 2021 (20), Fall 2022 (32), Fall 2023 (26), Fall 2024 (19), Fall 2025 (41), Fall 2026 (45)
+    website: caseyjwichman.com/econ4210
+    notes:
+    - >-
+      <a href="https://www.caseyjwichman.com/climate-econ/" target="_blank">Course notes (in progress)</a>
+    - Fall 2022 CIOS Honor Roll
+    - >-
+      <a href="https://blog.ctl.gatech.edu/2024/02/02/georgia-tech-2023-cios-award-winners/" target="_blank">2023
+      Annual CIOS Award</a> (one of 40 faculty across Georgia Tech)
+    - Fall 2025 CIOS Honor Roll
+    - If you're interested in teaching materials for this course, please email me.
+  - title: ECON 7102 — Environmental Economics I <em>(Ph.D. field course)</em>
+    terms: Fall 2022 (12), Fall 2023 (9), Fall 2025 (8), Fall 2026 (7)
+    website: caseyjwichman.com/econ7102
+
+- heading: previous
+  courses:
+  - title: 'IPEC 329 — Environmental Economic Policy: Domestic and Global Applications'
+    institution: Georgetown University
+    terms: Spring 2017 — Instructor
+  - title: AREC 624 — Applied Econometrics II <em>(Ph.D. level)</em>
+    institution: University of Maryland, College Park
+    terms: Spring 2014 — TA, Profs. Anna Alberini and Richard Just
+    note: Outstanding Teaching Assistant Award, CANR; Distinguished Graduate Student Teacher, UMD
+    hidden: true
+  - title: AREC 455 — Economics of Land Use
+    institution: University of Maryland, College Park
+    terms: Fall 2012 — TA, Prof. David Newburn
+    hidden: true
+  - title: ECON 299 — Environmental Economics
+    institution: Ithaca College
+    terms: Spring 2008–Fall 2009 — TA, Prof. William Kolberg
+    hidden: true
